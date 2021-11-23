@@ -1,4 +1,4 @@
-# introduction
+# Introduction
 based on minimal mistakes:
 
 https://mmistakes.github.io/minimal-mistakes/docs/configuration/
@@ -24,11 +24,11 @@ toc_icon: "cog"
 toc_sticky : true
 ---
 ```
-# images
+# Images
 images to be added to the /assets/images folder
 will have the relative url /asset/images/xxx.png
 
-# navigation
+# Navigation
 navigation is done via _data/navigation.yml
 
 * main home page navigation (top bar)

@@ -1,5 +1,7 @@
 # minimal mistakes
 
+The website is using github templates from minimal mistakes.
+
 # adding a new page
 
 * The content should be in markdown.

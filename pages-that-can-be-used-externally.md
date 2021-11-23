@@ -5,3 +5,4 @@ List of pages that can be used externally by other websites
 * www.iotivity.org/get-involved
 * https://iotivity.org/getting-started/
 * https://iotivity.org/tools/
+* https://iotivity.org/architecture/

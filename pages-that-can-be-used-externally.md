@@ -1,0 +1,6 @@
+
+List of pages that can be used externally by other websites
+
+* www.iotivity.org
+* www.iotivity.org/get-involved
+* https://iotivity.org/getting-started/
